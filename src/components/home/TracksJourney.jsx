@@ -91,18 +91,18 @@ export function TracksJourney() {
       const startY = titleBottom + 16;
       const pts = m
         ? [
-            [W * 0.88, startY],
-            [W * xs[0], ys_val[0]],
-            [W * xs[1], ys_val[1]],
-            [W * xs[2], ys_val[2]],
-            [W * 0.88, st2Bottom + 55],
-            [W * 0.5, endY]
-          ]
+          [W * 0.88, startY],
+          [W * xs[0], ys_val[0]],
+          [W * xs[1], ys_val[1]],
+          [W * xs[2], ys_val[2]],
+          [W * 0.88, st2Bottom + 55],
+          [W * 0.5, endY]
+        ]
         : [
-            [W * 0.5, startY],
-            ...ys_val.map((y, i) => [W * xs[i], y]),
-            [W * 0.5, endY]
-          ];
+          [W * 0.5, startY],
+          ...ys_val.map((y, i) => [W * xs[i], y]),
+          [W * 0.5, endY]
+        ];
 
       let d = `M${pts[0][0]},${pts[0][1]}`;
       for (let i = 1; i < pts.length; i++) {

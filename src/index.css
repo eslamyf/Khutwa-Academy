@@ -1201,6 +1201,23 @@ footer {
   justify-content: space-between;
   align-items: center;
   font-size: 0.9rem;
+  gap: 16px;
+}
+
+.footer-credit,
+.mob-menu-credit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.footer-credit a,
+.mob-menu-credit a {
+  color: var(--cyan);
+  text-decoration: none;
 }
 
 footer img {
